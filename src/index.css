@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, #root {
+    @apply overflow-x-hidden max-w-full;
+  }
+  body {
+    @apply bg-black text-gray-300 overflow-x-hidden max-w-full font-sans;
+  }
+}
+
+.dot-pattern {
+  position: relative;
+  background-color: #000;
+  background-image:
+    radial-gradient(circle, rgba(148,163,194,0.15) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+.sweep-glow {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.sweep-1 {
+  width: 350px; height: 350px;
+  background: radial-gradient(ellipse, rgba(148,163,194,0.20) 0%, transparent 65%);
+  animation: glow-x-1 11s ease-in-out infinite alternate, glow-y-1 7s ease-in-out infinite alternate;
+}
+.sweep-2 {
+  width: 280px; height: 280px;
+  background: radial-gradient(ellipse, rgba(148,163,194,0.17) 0%, transparent 60%);
+  animation: glow-x-2 13s ease-in-out infinite alternate, glow-y-2 9s ease-in-out infinite alternate;
+}
+.sweep-3 {
+  width: 320px; height: 320px;
+  background: radial-gradient(ellipse, rgba(148,163,194,0.15) 0%, transparent 65%);
+  animation: glow-x-3 17s ease-in-out infinite alternate, glow-y-3 11s ease-in-out infinite alternate;
+}
+.sweep-4 {
+  width: 260px; height: 260px;
+  background: radial-gradient(ellipse, rgba(148,163,194,0.18) 0%, transparent 60%);
+  animation: glow-x-4 9s ease-in-out infinite alternate, glow-y-4 13s ease-in-out infinite alternate;
+}
+.sweep-5 {
+  width: 300px; height: 300px;
+  background: radial-gradient(ellipse, rgba(148,163,194,0.14) 0%, transparent 65%);
+  animation: glow-x-5 15s ease-in-out infinite alternate, glow-y-5 8s ease-in-out infinite alternate;
+}
+
+@keyframes glow-x-1 { 0% { left: -5%; } 33% { left: 65%; } 66% { left: 25%; } 100% { left: 85%; } }
+@keyframes glow-y-1 { 0% { top: -5%; } 25% { top: 55%; } 50% { top: 15%; } 75% { top: 75%; } 100% { top: 10%; } }
+
+@keyframes glow-x-2 { 0% { left: 80%; } 33% { left: 15%; } 66% { left: 55%; } 100% { left: -5%; } }
+@keyframes glow-y-2 { 0% { top: 65%; } 25% { top: 5%; } 50% { top: 45%; } 75% { top: -5%; } 100% { top: 55%; } }
+
+@keyframes glow-x-3 { 0% { left: 40%; } 25% { left: -5%; } 50% { left: 75%; } 75% { left: 30%; } 100% { left: 90%; } }
+@keyframes glow-y-3 { 0% { top: 80%; } 33% { top: 20%; } 66% { top: 60%; } 100% { top: -5%; } }
+
+@keyframes glow-x-4 { 0% { left: 90%; } 50% { left: 10%; } 100% { left: 70%; } }
+@keyframes glow-y-4 { 0% { top: 10%; } 33% { top: 70%; } 66% { top: 30%; } 100% { top: 85%; } }
+
+@keyframes glow-x-5 { 0% { left: 5%; } 25% { left: 50%; } 50% { left: 80%; } 75% { left: 20%; } 100% { left: 60%; } }
+@keyframes glow-y-5 { 0% { top: 40%; } 50% { top: -5%; } 100% { top: 70%; } }
+
+.dot-pattern-fade {
+  background-image: radial-gradient(circle, rgba(148,163,194,0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 40%, transparent 100%);
+}
+
+@keyframes progress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  opacity: 0;
+  animation: fade-up 0.7s ease-out forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
