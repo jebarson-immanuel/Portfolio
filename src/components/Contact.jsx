@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { Mail, ArrowUpRight } from 'lucide-react';
 import linkedinLogo from '../../assests/linkedin.png';
 import mediumLogo from '../../assests/medium.png';
-import hackeroneLogo from '../../assests/hackerone.webp';
-import bugcrowdLogo from '../../assests/bugcrowd.webp';
+import hackeroneLogo from '../../assests/hackerone.png';
+import bugcrowdLogo from '../../assests/bugcrowd.png';
 
 const Contact = () => {
     const socials = [
