@@ -36,7 +36,7 @@ function App() {
     }
 
     return (
-        <div className="bg-brand-bg min-h-screen text-brand-charcoal overflow-x-hidden max-w-[100vw]">
+        <div className="bg-brand-bg min-h-screen text-brand-charcoal">
             <Navbar />
             <Hero />
             <About />
