@@ -5,11 +5,14 @@
 @tailwind utilities;
 
 @layer base {
-  html, #root {
+  html {
     @apply overflow-x-hidden max-w-full;
   }
   body {
     @apply bg-brand-bg text-brand-charcoal overflow-x-hidden max-w-full font-sans;
+  }
+  #root {
+    @apply max-w-full;
   }
 }
 
