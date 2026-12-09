@@ -9,7 +9,7 @@
     @apply overflow-x-hidden max-w-full;
   }
   body {
-    @apply bg-brand-bg text-brand-charcoal overflow-x-hidden max-w-full font-sans;
+    @apply bg-brand-bg text-brand-charcoal max-w-full font-sans;
   }
   #root {
     @apply max-w-full;
